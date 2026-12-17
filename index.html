@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games by Emergence Studio</title>
+  <meta name="description" content="Explore games by Emergence Studio. Play Plot Twist, a daily drawing game where you answer a question with a curve and compare it with everyone else’s.">
+  <link rel="canonical" href="https://emergence.studio/">
+  <link rel="icon" type="image/svg+xml" href="./assets/lotus.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Emergence Studio">
+  <meta property="og:url" content="https://emergence.studio/">
+  <meta property="og:title" content="Games by Emergence Studio">
+  <meta property="og:description" content="Find your next game from Emergence Studio.">
+  <meta property="og:image" content="https://emergence.studio/assets/plot-twist.webp">
+  <meta property="og:image:alt" content="An ink blot rides a giant pencil along a red curve.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="./assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./studio.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Emergence Studio home">
+      <img src="./assets/lotus.svg" alt="" width="48" height="30">
+      Emergence
+    </a>
+    <button class="about" type="button" aria-haspopup="dialog" aria-controls="studio" hidden>
+      About
+      <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
+        <path d="M10 3v14M3 10h14"/>
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <h1>Games<svg class="rays" aria-hidden="true" viewBox="0 0 62 54">
+      <path d="M5 27Q6 13 11 2Q14 0 19 3Q18 12 10 29Z M20 33Q28 20 44 11Q48 11 50 18L24 37Z M30 44Q44 40 59 41Q62 44 60 50L30 49Z"/>
+    </svg></h1>
+
+    <section class="games" aria-label="Game collection">
+      <article class="game">
+        <div class="cover">
+          <img src="./assets/plot-twist.webp" width="1536" height="1024" fetchpriority="high" alt="A grinning ink blot on a yellow pencil surfs a looping red line across graph paper.">
+        </div>
+        <div class="details">
+          <div class="category">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="16" rx="3"/>
+              <path d="M7.5 3v4M16.5 3v4M3 10h18M8 15.5l2.5 2.5 5-5"/>
+            </svg>
+            Daily drawing game
+          </div>
+          <h2>Plot Twist</h2>
+          <p id="plot-twist-description">Draw a curve to answer today’s question. Then see how your line compares with the group average.</p>
+          <a class="action" href="https://plot-twist-daily.emergencestudio.chatgpt.site/" aria-label="Play game — Plot Twist" aria-describedby="plot-twist-description">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3.1c0-1.5 1.4-2.1 2.6-1.4l10 5.9c1.1.6 1.1 2.2 0 2.8l-10 5.9C4.4 17 3 16.4 3 14.9z"/></svg>
+            Play game
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2026 Emergence Studio</small>
+    <svg class="loop" aria-hidden="true" width="92" height="30" viewBox="0 0 92 30">
+      <path d="M3 21C13 11 25 7 40 16S59 31 65 22C74 9 50 -6 49 9C48 25 71 23 89 7"/>
+    </svg>
+  </footer>
+
+  <dialog id="studio" aria-labelledby="studio-title">
+    <div class="sheet">
+      <button type="button" class="close" aria-label="Close" autofocus>
+        <svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+          <path d="M4 4l12 12M4 16 16 4"/>
+        </svg>
+      </button>
+      <img src="./assets/lotus.svg" alt="" width="64" height="40">
+      <h2 id="studio-title">Emergence Studio</h2>
+      <p>We make games that help people get to know one another. Each one gives you a different way to share how you see the world.</p>
+    </div>
+  </dialog>
+</body>
+</html>
